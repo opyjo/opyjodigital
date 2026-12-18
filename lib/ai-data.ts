@@ -55,7 +55,7 @@ export const COMPANY_DATA = {
         { step: 4, name: "Launch", description: "Rigorous testing, site launch, and training on how to manage it" }
     ],
     portfolio: [
-        { name: "Canada Citizenship Guide", type: "Education Platform", result: "95% Pass Rate", link: "https://www.canadacitizenshipguide.ca/" },
+        { name: "Canada Citizenship Guide", type: "Education Platform", result: "95% Pass Rate" },
         { name: "Driver Guide Canada", type: "Education Resource", result: "High User Engagement", link: "https://www.driverguide.ca/" },
         { name: "Kids Learn AI", type: "Interactive Learning", result: "Innovative AI Integration", link: "https://www.kidslearnai.ca/" },
         { name: "Planning Poker", type: "Developer Tool", result: "Improved Team Efficiency", link: "https://planning-poker-nu-two.vercel.app/" },

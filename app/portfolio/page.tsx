@@ -17,7 +17,6 @@ export default function PortfolioPage() {
       description:
         "A comprehensive study guide and practice test platform for the Canadian citizenship exam. Features interactive quizzes and progress tracking.",
       image: "/images/canada-citizenship.png",
-      link: "https://www.canadacitizenshipguide.ca/",
       results: "95% Pass Rate",
     },
     {
@@ -140,11 +139,13 @@ export default function PortfolioPage() {
                     <div className="font-bold text-foreground">{project.results}</div>
                   </div>
                 </div>
-                <Button asChild size="lg" className="group">
-                  <Link href={project.link}>
-                    View Case Study <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                </Button>
+                {project.link && (
+                  <Button asChild size="lg" className="group">
+                    <Link href={project.link}>
+                      View Case Study <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                    </Link>
+                  </Button>
+                )}
               </div>
             </div>
           ))}
